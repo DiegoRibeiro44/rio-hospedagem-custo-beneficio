@@ -1,0 +1,21 @@
+# Ambiente Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dados brutos (baixados localmente)
+data/raw/*.csv
+!data/raw/README.md
+
+# Saidas geradas
+outputs/*
+!outputs/.gitkeep
