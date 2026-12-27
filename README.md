@@ -85,3 +85,7 @@ deve estar na pasta `notebooks/` (comportamento padrão ao abrir o notebook por 
 ## Resultado esperado
 
 Gráfico de barras com o score médio de custo-benefício por bairro, do maior para o menor, e o nome do bairro com o melhor resultado.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
